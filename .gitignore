@@ -1,0 +1,17 @@
+# PlanTag runtime data
+plans.json
+settings.json
+error.log
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.tmp
+*.bak
+
+# Archives generated for release
+*.zip
